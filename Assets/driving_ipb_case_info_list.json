@@ -1,0 +1,254 @@
+{
+  "DrivingACC-87": [
+    "DrivingACC-87",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   0kph",
+    "1m/s²(1000NM)   "
+  ],
+  "DrivingACC-88": [
+    "DrivingACC-88",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   0kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-89": [
+    "DrivingACC-89",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   0kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-90": [
+    "DrivingACC-90",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   20kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-91": [
+    "DrivingACC-91",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   20kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-92": [
+    "DrivingACC-92",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   20kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-93": [
+    "DrivingACC-93",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   80kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-94": [
+    "DrivingACC-94",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   80kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-95": [
+    "DrivingACC-95",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   80kph",
+    "2m/s²(2000NM)   "
+  ],
+  "DrivingACC-96": [
+    "DrivingACC-96",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   120kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-97": [
+    "DrivingACC-97",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   120kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-98": [
+    "DrivingACC-98",
+    "加速",
+    "加速度斜率0.5m/s³\n(扭矩斜率400Nm/s)",
+    "   120kph",
+    "2m/s²(2000NM)   "
+  ],
+  "DrivingACC-99": [
+    "DrivingACC-99",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   0kph",
+    "1m/s²(1000NM)   "
+  ],
+  "DrivingACC-100": [
+    "DrivingACC-100",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   0kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-101": [
+    "DrivingACC-101",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   0kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-102": [
+    "DrivingACC-102",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   20kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-103": [
+    "DrivingACC-103",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   20kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-104": [
+    "DrivingACC-104",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   20kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-105": [
+    "DrivingACC-105",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-106": [
+    "DrivingACC-106",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-107": [
+    "DrivingACC-107",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "2m/s²(2000NM)   "
+  ],
+  "DrivingACC-108": [
+    "DrivingACC-108",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-109": [
+    "DrivingACC-109",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-110": [
+    "DrivingACC-110",
+    "加速",
+    "加速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "2m/s²(2000NM)   "
+  ],
+  "DrivingACC-111": [
+    "DrivingACC-111",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   0kph",
+    "1m/s²(1000NM)   "
+  ],
+  "DrivingACC-112": [
+    "DrivingACC-112",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   0kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-113": [
+    "DrivingACC-113",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   0kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-114": [
+    "DrivingACC-114",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   20kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-115": [
+    "DrivingACC-115",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   20kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-116": [
+    "DrivingACC-116",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   20kph",
+    "3m/s²(3000NM)   "
+  ],
+  "DrivingACC-117": [
+    "DrivingACC-117",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   80kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-118": [
+    "DrivingACC-118",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   80kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-119": [
+    "DrivingACC-119",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   80kph",
+    "2m/s²(2000NM)   "
+  ],
+  "DrivingACC-120": [
+    "DrivingACC-120",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   120kph",
+    "   0.5m/s²(500NM)   "
+  ],
+  "DrivingACC-121": [
+    "DrivingACC-121",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   120kph",
+    "   1.5m/s²(1500NM)   "
+  ],
+  "DrivingACC-122": [
+    "DrivingACC-122",
+    "加速",
+    "加速度斜率2m/s³\n(扭矩斜率1600Nm/s)",
+    "   120kph",
+    "2m/s²(2000NM)   "
+  ]
+}

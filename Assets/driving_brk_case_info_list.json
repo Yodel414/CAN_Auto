@@ -1,0 +1,142 @@
+{
+  "DrivingBrk-67": [
+    "DrivingBrk-67",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   10kph",
+    "   -0.5m/s²(-500NM)   "
+  ],
+  "DrivingBrk-68": [
+    "DrivingBrk-68",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   10kph",
+    "   -1.5m/s²(-1500NM)   "
+  ],
+  "DrivingBrk-69": [
+    "DrivingBrk-69",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   10kph",
+    "   -5m/s²(-5000NM)   "
+  ],
+  "DrivingBrk-70": [
+    "DrivingBrk-70",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   40kph",
+    "   -0.5m/s²(-500NM)   "
+  ],
+  "DrivingBrk-71": [
+    "DrivingBrk-71",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   40kph",
+    "   -1.5m/s²(-1500NM)   "
+  ],
+  "DrivingBrk-72": [
+    "DrivingBrk-72",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   40kph",
+    "   -5m/s²(-5000NM)   "
+  ],
+  "DrivingBrk-73": [
+    "DrivingBrk-73",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "   -0.5m/s²(-500NM)   "
+  ],
+  "DrivingBrk-74": [
+    "DrivingBrk-74",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "   -1.5m/s²(-1500NM)   "
+  ],
+  "DrivingBrk-75": [
+    "DrivingBrk-75",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   80kph",
+    "   -3.5m/s²(-3500)   "
+  ],
+  "DrivingBrk-76": [
+    "DrivingBrk-76",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "   -0.5m/s²(-500NM)   "
+  ],
+  "DrivingBrk-77": [
+    "DrivingBrk-77",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "   -1.5m/s²(-1500NM)   "
+  ],
+  "DrivingBrk-78": [
+    "DrivingBrk-78",
+    "减速",
+    "减速度斜率1m/s³\n(扭矩斜率800Nm/s)",
+    "   120kph",
+    "   -3.5m/s²(-3500NM)   "
+  ],
+  "DrivingBrk-79": [
+    "DrivingBrk-79",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   10kph",
+    "   -3m/s²(-3000NM)   "
+  ],
+  "DrivingBrk-80": [
+    "DrivingBrk-80",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   10kph",
+    "   -5m/s²(-5000NM)   "
+  ],
+  "DrivingBrk-81": [
+    "DrivingBrk-81",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   40kph",
+    "   -3m/s²(-3000NM)   "
+  ],
+  "DrivingBrk-82": [
+    "DrivingBrk-82",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   40kph",
+    "   -5m/s²(-5000NM)   "
+  ],
+  "DrivingBrk-83": [
+    "DrivingBrk-83",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   60kph",
+    "   -3m/s²(-3000NM)   "
+  ],
+  "DrivingBrk-84": [
+    "DrivingBrk-84",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   60kph",
+    "   -5m/s²(-5000NM)   "
+  ],
+  "DrivingBrk-85": [
+    "DrivingBrk-85",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   120kph",
+    "   -2m/s²(-2000NM)   "
+  ],
+  "DrivingBrk-86": [
+    "DrivingBrk-86",
+    "减速",
+    "减速度斜率5m/s³\n(扭矩斜率4000Nm/s)",
+    "   120kph",
+    "   -3.5m/s²(-3500NM)   "
+  ]
+}
